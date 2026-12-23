@@ -45,11 +45,3 @@ Somewhere between Tony Stark's overconfidence and Monkey D. Luffy's unstoppable 
 | [**J**unction](https://github.com/devtdlv/junction) | Local-first Windows desktop toolkit for folder scanning, safe file organization, duplicate detection, and bulk renaming *([v0.1.0 released](https://github.com/devtdlv/junction/releases/tag/v0.1.0))* | Python · PySide6 · SQLite |
 | [**I**nsight](https://github.com/devtdlv/insight) | Privacy-first product analytics app to track events, analyze user activity, and explore project insights through a modern dashboard | Laravel 12 · React · TypeScript · Inertia.js · MariaDB |
 | [**E**quity](https://github.com/devtdlv/equity) | Personal finance and cash-flow management to track accounts, understand spending, and plan ahead | Laravel 12 · React · TypeScript · Inertia.js · MariaDB |
-
-## 📊 GitHub Stats
-
-<!-- Generated daily by .github/workflows/metrics.yml into the "metrics" branch -->
-<p>
-  <img align="top" width="49%" src="https://raw.githubusercontent.com/devtdlv/devtdlv/metrics/github-metrics.svg" alt="GitHub profile, repositories and languages" />
-  <img align="top" width="49%" src="https://raw.githubusercontent.com/devtdlv/devtdlv/metrics/github-metrics-langs.svg" alt="GitHub activity and contributions calendar" />
-</p>
